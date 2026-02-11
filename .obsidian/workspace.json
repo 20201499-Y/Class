@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Actividad 05 - General Skills 1"
             }
+          },
+          {
+            "id": "a2cdd43d86813dd4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Actividad 06 - General Skills 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Actividad 06 - General Skills 2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -181,8 +196,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4d5e0cd53fc35f07",
+  "active": "a2cdd43d86813dd4",
   "lastOpenFiles": [
-    "Actividad 05 - General Skills 1.md"
+    "Actividad 05 - General Skills 1.md",
+    "Actividad 06 - General Skills 2.md"
   ]
 }
